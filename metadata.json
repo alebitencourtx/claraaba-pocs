@@ -1,0 +1,6 @@
+{
+  "name": "ClaraABA — Gestão Clínica para Terapia ABA e TEA",
+  "description": "Provas de conceito interativas do SaaS para clínicas de autismo em português brasileiro: coleta de dados por toque, latência e eventos ABC em modo offline, auditoria de prontuário, curvas longitudinais, biblioteca multidisciplinar, portal da família e painel de ROI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
